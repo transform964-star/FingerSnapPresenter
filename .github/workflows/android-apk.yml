@@ -30,7 +30,7 @@ jobs:
           unzip -o FingerSnapPresenter-GitHub-build.zip -d source
 
       - name: Build APK
-        run: gradle -p source/android assembleDebug
+        run: gradle -p source/FingerSnapPresenter/android assembleDebug
 
       - uses: actions/upload-artifact@v4
         with:
